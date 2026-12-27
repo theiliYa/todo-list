@@ -2,6 +2,10 @@
 
 A small to-do app built with plain HTML, CSS and JavaScript.
 
+![Preview of the To-Do List app](./preview.png)
+
+**Live demo:** [theiliya.github.io/todo-list](https://theiliya.github.io/todo-list/)
+
 ## Features
 
 - Add tasks (press Enter or click **Add**)
@@ -21,3 +25,7 @@ Open `index.html` in any modern browser. There is nothing to install.
 - Event handling (forms, clicks, checkboxes, input)
 - Array methods (`filter`, `map`)
 - Saving data with `localStorage` and handling invalid saved data
+
+## License
+
+MIT

@@ -73,8 +73,15 @@ function render() {
   });
 }
 
+function createId() {
+  if (window.crypto && typeof window.crypto.randomUUID === "function") {
+    return window.crypto.randomUUID();
+  }
+  return Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 8);
+}
+
 function addTodo(text) {
-  todos.unshift({ id: Date.now().toString(36), text, done: false });
+  todos.unshift({ id: createId(), text, done: false });
   saveTodos();
   render();
 }
