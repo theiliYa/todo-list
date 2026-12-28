@@ -6,6 +6,7 @@ const list = document.getElementById("todo-list");
 const counter = document.getElementById("counter");
 const emptyState = document.getElementById("empty-state");
 const filterButtons = document.querySelectorAll(".filter");
+const clearDoneButton = document.getElementById("clear-done");
 
 let todos = loadTodos();
 let filter = "all";
@@ -61,6 +62,7 @@ function render() {
 
   const remaining = todos.filter((todo) => !todo.done).length;
   counter.textContent = `${remaining} of ${todos.length} left`;
+  clearDoneButton.hidden = !todos.some((todo) => todo.done);
 
   emptyState.hidden = visible.length > 0;
   emptyState.textContent =
@@ -100,6 +102,12 @@ function deleteTodo(id) {
   render();
 }
 
+function clearDone() {
+  todos = todos.filter((todo) => !todo.done);
+  saveTodos();
+  render();
+}
+
 form.addEventListener("submit", (event) => {
   event.preventDefault();
   const text = input.value.trim();
@@ -116,5 +124,7 @@ filterButtons.forEach((button) => {
     render();
   });
 });
+
+clearDoneButton.addEventListener("click", clearDone);
 
 render();
