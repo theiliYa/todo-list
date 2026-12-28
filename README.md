@@ -2,8 +2,6 @@
 
 A small to-do app built with plain HTML, CSS and JavaScript.
 
-![Preview of the To-Do List app](./preview.png)
-
 **Live demo:** [theiliya.github.io/todo-list](https://theiliya.github.io/todo-list/)
 
 ## Features
