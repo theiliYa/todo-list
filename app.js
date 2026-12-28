@@ -62,6 +62,7 @@ function render() {
 
   const remaining = todos.filter((todo) => !todo.done).length;
   counter.textContent = `${remaining} of ${todos.length} left`;
+  document.title = remaining > 0 ? `(${remaining}) To-Do List` : "To-Do List";
   clearDoneButton.hidden = !todos.some((todo) => todo.done);
 
   emptyState.hidden = visible.length > 0;
