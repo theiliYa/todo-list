@@ -11,6 +11,7 @@ A small to-do app built with plain HTML, CSS and JavaScript.
 - Add tasks (press Enter or click **Add**)
 - Mark tasks as done
 - Delete tasks
+- Clear all completed tasks at once with the **Clear done** button
 - Filter tasks: All / Active / Done
 - Saves tasks in the browser with `localStorage`, so they stay after a refresh
 - Shows how many tasks are left
